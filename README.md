@@ -18,6 +18,7 @@ Datasets
 - Reviews.csv -- contains review records and dates.
   
 Data Preparation and Analysis
+
 The datasets were imported into MySQL and checked for missing values,
 duplicate identifiers, and unusual prices. The listings and reviews
 tables were connected using listing_id. SQL queries were used to

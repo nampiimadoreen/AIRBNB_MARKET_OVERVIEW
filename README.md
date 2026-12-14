@@ -4,6 +4,7 @@ I did this project during my week 1 internship with ANALYST LAB AFRICA
 Airbnb Market Performance and Listing Insights
 
 Project Overview
+
 This project analyses Airbnb listings and guest review activity across
 10 cities. It explores listing distribution, room and property types,
 advertised prices, host performance, and review trends.
@@ -15,7 +16,7 @@ Tools Used
 Datasets
 - Listings.csv -- contains listing and host information.
 - Reviews.csv -- contains review records and dates.
-- 
+  
 Data Preparation and Analysis
 The datasets were imported into MySQL and checked for missing values,
 duplicate identifiers, and unusual prices. The listings and reviews

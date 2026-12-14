@@ -48,7 +48,7 @@ Key Findings
 - Entire apartments were the most common property type, with 138,988
   listings.
 - Review activity was highest in 2019 and declined in 2020 and
-  2021.
+  2021, this is suspected to have been caused due to COVID-19 that came with travel restrictions hence less bookings.
   
 Limitations
 - Prices are recorded in local currencies and should be compared

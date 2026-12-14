@@ -1,6 +1,8 @@
 # AIRBNB_MARKET_OVERVIEW
 I did this project during my week 1 internship with ANALYST LAB AFRICA 
+
 Airbnb Market Performance and Listing Insights
+
 Project Overview
 This project analyses Airbnb listings and guest review activity across
 10 cities. It explores listing distribution, room and property types,
@@ -40,6 +42,16 @@ Key Findings
 - Review activity was highest in 2019 and declined in 2020 and
   2021.
 Limitations
+
+DASHBOARD SCREENSHOOTS( Made in PowerBI)
+<img width="767" height="441" alt="airbnb1" src="https://github.com/user-attachments/assets/d4967780-8716-4ce0-b029-a66a69b33340" />
+<img width="726" height="406" alt="airbnb 2" src="https://github.com/user-attachments/assets/2d85c18c-1664-44e7-bb3c-8f11da65ba3c" />
+<img width="692" height="378" alt="airbnb 3" src="https://github.com/user-attachments/assets/bcf48df7-14c4-4f6e-8946-b2a691a8b4cd" />
+<img width="745" height="409" alt="airbnb 4" src="https://github.com/user-attachments/assets/f0163fcd-81f0-4390-b689-e8f94681c17b" />
+
+
+
+
 - Prices are recorded in local currencies and should be compared
   within the same city.
 - Some listing and host details are missing.
